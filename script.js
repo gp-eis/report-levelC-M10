@@ -473,18 +473,15 @@ function playDressupStageClip(config,level,replay=false){
   video.onended=()=>{if(video.ended)showFinal()};
   video.onerror=()=>{if(video.error||video.dataset.gpStreamState==="error")showFinal()};
   video.onplaying=()=>{if(current())video.hidden=false;else stopIfAbandoned()};
-  if(window.GPStreamMedia){
-    window.GPStreamMedia.setVideoSource(video,clip);
-    video.currentTime=0;
-    window.GPStreamMedia.primeVideo(video);
-  }else{
-    video.src=clip;
-    video.currentTime=0;
-    video.load();
-  }
   const begin=()=>{
     if(!current())return;
     dressupClipTimer=null;
+    if(window.GPStreamMedia){
+      window.GPStreamMedia.setVideoSource(video,clip,true);
+    }else{
+      video.src=clip;
+      video.load();
+    }
     video.play().then(()=>{if(current())speakDressupDialogue(config,level);else stopIfAbandoned()}).catch(showFinal);
   };
   // A new earned look retains its short still-image pause; replay starts directly.
