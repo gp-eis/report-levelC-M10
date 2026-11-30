@@ -47,8 +47,13 @@ window.GP_DRESSUP_CONFIGS = {
       "the cap, boots and woodland vest",
       "all four rewards, including the hedgehog notebook"
     ],
-    "clips": [],
-    "clipHasDialogue": false,
+    "clips": [
+      "assets/month10/dressup/week-1/01-mole-cap.mp4",
+      "assets/month10/dressup/week-1/02-field-boots.mp4",
+      "assets/month10/dressup/week-1/03-woodland-vest.mp4",
+      "assets/month10/dressup/week-1/04-hedgehog-notebook-take-02.mp4"
+    ],
+    "clipHasDialogue": true,
     "dialogues": [
       "A mole on my cap! My field boots come next.",
       "Field boots, ready to go! Let’s put on my woodland vest.",
@@ -104,8 +109,13 @@ window.GP_DRESSUP_CONFIGS = {
       "the jade leaf clip, counting belt, and woodland jacket set",
       "all four rewards, including the mole count board and leaf mantle"
     ],
-    "clips": [],
-    "clipHasDialogue": false,
+    "clips": [
+      "assets/month10/dressup/week-2/01-leaf-clip.mp4",
+      "assets/month10/dressup/week-2/02-counting-belt.mp4",
+      "assets/month10/dressup/week-2/03-woodland-jacket-take-03.mp4",
+      "assets/month10/dressup/week-2/04-grand-finale.mp4"
+    ],
+    "clipHasDialogue": true,
     "dialogues": [
       "A little leaf for my hair! My counting belt comes next.",
       "The pouch can hold my counters. Let’s put on my jacket!",
@@ -161,8 +171,13 @@ window.GP_DRESSUP_CONFIGS = {
       "the pasture cap, field boots, and pasture vest",
       "all four rewards, including the animal notebook and meadow cape"
     ],
-    "clips": [],
-    "clipHasDialogue": false,
+    "clips": [
+      "assets/month10/dressup/week-3/01-pasture-cap.mp4",
+      "assets/month10/dressup/week-3/02-field-boots.mp4",
+      "assets/month10/dressup/week-3/03-pasture-vest-take-02.mp4",
+      "assets/month10/dressup/week-3/04-grand-finale.mp4"
+    ],
+    "clipHasDialogue": true,
     "dialogues": [
       "A cozy pasture cap! I’ll put on my field boots next.",
       "A stomp in my field boots! Let’s add my pasture vest.",
@@ -218,8 +233,13 @@ window.GP_DRESSUP_CONFIGS = {
       "the lookout scarf, field vest, and trail bag",
       "all four rewards, including the binoculars and feather cape"
     ],
-    "clips": [],
-    "clipHasDialogue": false,
+    "clips": [
+      "assets/month10/dressup/week-4/01-lookout-scarf.mp4",
+      "assets/month10/dressup/week-4/02-field-vest.mp4",
+      "assets/month10/dressup/week-4/03-trail-bag-take-02.mp4",
+      "assets/month10/dressup/week-4/04-grand-finale.mp4"
+    ],
+    "clipHasDialogue": true,
     "dialogues": [
       "My plum scarf is snug! Let’s add my field vest.",
       "Golden pockets for a lookout! My trail bag comes next.",
