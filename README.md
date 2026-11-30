@@ -1,7 +1,1 @@
-# GP Report · Level C · Month 10
-
-Month 10 URL reservation holding page.
-
-GitHub Pages address: https://gp-eis.github.io/report-levelC-M10/
-
-This package contains only a Coming soon page. Learning activities, source books and private working files are not included.
+# GP Report · Month 10 · Level C
