@@ -220,3 +220,10 @@ button.week-card{cursor:pointer}
   .c-multiplication-question #choices .choice{padding:10px}
   .c-multiplication-question #choices .choice-picture{height:105px}
 }
+
+.practice-speaker.speaking{background:#ffe48b;box-shadow:0 4px 0 #b79530}
+.character-stage #dressup-character{aspect-ratio:1;object-fit:contain}
+@media(max-width:900px){.character-stage .dressup-video{object-fit:contain}}
+@media(max-height:500px) and (orientation:landscape){
+  .character-stage{max-width:min(510px,calc(100vh - 56px));max-width:min(510px,calc(100dvh - 56px))}
+}

@@ -125,7 +125,7 @@ function stopSpeech(){
 function speakMessage(message,button){
   const text=typeof message==="string"?message:message?.text;
   if(!text)return;
-  const start=()=>{if(button){button.dataset.idleLabel=button.dataset.idleLabel||button.innerHTML;button.classList.add("speaking");button.innerHTML='<span aria-hidden="true">🔊</span> Playing…'}};
+  const start=()=>{if(button){button.dataset.idleLabel=button.dataset.idleLabel||button.innerHTML;button.classList.add("speaking");if(!button.classList.contains("practice-speaker"))button.innerHTML='<span aria-hidden="true">🔊</span> Playing…'}};
   const restore=()=>{if(button){button.classList.remove("speaking");if(button.dataset.idleLabel)button.innerHTML=button.dataset.idleLabel}};
   const fallback=hooks=>{
     if(!("speechSynthesis" in window)||typeof SpeechSynthesisUtterance!=="function"){hooks.onerror();return}
@@ -472,7 +472,15 @@ function playDressupStageClip(config,level,replay=false){
   video.onplay=()=>{if(!current())stopIfAbandoned()};
   video.onended=()=>{if(video.ended)showFinal()};
   video.onerror=()=>{if(video.error||video.dataset.gpStreamState==="error")showFinal()};
-  video.onplaying=()=>{if(current())video.hidden=false;else stopIfAbandoned()};
+  video.onplaying=()=>{
+    if(!current()){stopIfAbandoned();return}
+    if(!video.hidden)return;
+    video.hidden=false;
+    const dialog=video.closest(".dressup-dialog"),frame=video.getBoundingClientRect();
+    const top=dialog.getBoundingClientRect().top+dialog.clientTop,bottom=top+dialog.clientHeight;
+    if(frame.top<top)dialog.scrollTop+=Math.floor(frame.top-top);
+    else if(frame.bottom>bottom)dialog.scrollTop+=Math.ceil(frame.bottom-bottom);
+  };
   const begin=()=>{
     if(!current())return;
     dressupClipTimer=null;
